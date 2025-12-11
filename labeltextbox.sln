@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "labeltextbox", "labeltextbox\labeltextbox.csproj", "{FCB720A6-03F8-477B-9E4C-DCC671C7BFCC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FCB720A6-03F8-477B-9E4C-DCC671C7BFCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCB720A6-03F8-477B-9E4C-DCC671C7BFCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCB720A6-03F8-477B-9E4C-DCC671C7BFCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCB720A6-03F8-477B-9E4C-DCC671C7BFCC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A24B2F0E-2A70-441F-8860-7A121C2F952F}
+	EndGlobalSection
+EndGlobal
